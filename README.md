@@ -8,8 +8,8 @@ and potential energy. Every number on the page comes from `lib.js`, the file the
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Pendulum-SHM-Lab/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Pendulum-SHM-Lab
+- Live page: https://amerkarim09.github.io/Amer-Karim-Pendulum-and-SHM/
+- Source: https://github.com/amerkarim09/Amer-Karim-Pendulum-and-SHM
 
 ## The formulas
 
